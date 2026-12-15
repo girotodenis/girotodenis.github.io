@@ -1,6 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <plugins schemaVersion="1">
-  <updatedAt>2026-12-15T19:07:53Z</updatedAt>
+  <updatedAt>2026-12-15T20:06:22Z</updatedAt>
+
+  <plugin id="icons-plugin">
+    <name>Icons</name>
+    <version>1.0.0</version>
+    <description>Temas de icones publicos (dark e light): Lucide, Tabler e Bootstrap</description>
+    <url>https://girotodenis.github.io/plugin-icons/</url>
+    <downloadUrl>https://girotodenis.github.io/plugin-icons/releases/icons-plugin-1.0.0.jar</downloadUrl>
+    <sha256>e98f18e390bc0f2dc34f8bc3110ba6f190f514f68b954b47e1ebf1aa24b4dd49</sha256>
+    <sizeBytes>141269</sizeBytes>
+    <minAppVersion>0.0.1</minAppVersion>
+    <releaseNotes>Versao inicial com 6 temas (dark/light) e 54 icones por tema.</releaseNotes>
+    <publishedAt>2026-12-15T20:06:22Z</publishedAt>
+  </plugin>
 
   <plugin id="renda-plugin">
     <name>Renda</name>
@@ -17,14 +30,14 @@
 
   <plugin id="teste-plugin">
     <name>Teste</name>
-    <version>1.0.0</version>
-    <description>Tela teste com icones padrões do sistema</description>
+    <version>1.1.0</version>
+    <description>Tela teste com icones padrões do sistema e do plugin-icons</description>
     <url>https://girotodenis.github.io/plugin-teste/</url>
-    <downloadUrl>https://girotodenis.github.io/plugin-teste/releases/teste-plugin-1.0.0.jar</downloadUrl>
-    <sha256>e23fbce51ec5060e0494d74af486e44389e6f28ac4221c5d606ae7ae9449d176</sha256>
-    <sizeBytes>18715</sizeBytes>
+    <downloadUrl>https://girotodenis.github.io/plugin-teste/releases/teste-plugin-1.1.0.jar</downloadUrl>
+    <sha256>2154e21d4d9bf7e19f662d90157fef3d69c4539cf87d7d2ae41aba72b8f30b0f</sha256>
+    <sizeBytes>25597</sizeBytes>
     <minAppVersion>0.0.1</minAppVersion>
-    <releaseNotes>Versao inicial do plugin Teste.</releaseNotes>
-    <publishedAt>2026-12-15T19:08:25Z</publishedAt>
+    <releaseNotes>Lista todos os icones do plugin-icons (dependencia icons-plugin).</releaseNotes>
+    <publishedAt>2026-12-15T20:06:22Z</publishedAt>
   </plugin>
 </plugins>
