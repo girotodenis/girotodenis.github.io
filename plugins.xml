@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <plugins schemaVersion="1">
-  <updatedAt>2026-12-15T16:55:00Z</updatedAt>
+  <updatedAt>2026-12-15T19:07:53Z</updatedAt>
 
   <plugin id="renda-plugin">
     <name>Renda</name>
@@ -13,5 +13,18 @@
     <minAppVersion>0.0.1</minAppVersion>
     <releaseNotes>Versao inicial do plugin Renda.</releaseNotes>
     <publishedAt>2026-12-15T16:55:00Z</publishedAt>
+  </plugin>
+
+  <plugin id="teste-plugin">
+    <name>Teste</name>
+    <version>1.0.0</version>
+    <description>Tela teste com icones padrões do sistema</description>
+    <url>https://girotodenis.github.io/plugin-teste/</url>
+    <downloadUrl>https://girotodenis.github.io/plugin-teste/releases/teste-plugin-1.0.0.jar</downloadUrl>
+    <sha256>fc859ccfcbf98d9b3927a4604d1d34c5b57a4b8e117e4632f85e636abe292617</sha256>
+    <sizeBytes>18751</sizeBytes>
+    <minAppVersion>0.0.1</minAppVersion>
+    <releaseNotes>Versao inicial do plugin Teste.</releaseNotes>
+    <publishedAt>2026-12-15T19:07:53Z</publishedAt>
   </plugin>
 </plugins>
