@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugins schemaVersion="1">
+  <updatedAt>2026-12-15T16:55:00Z</updatedAt>
+
+  <plugin id="renda-plugin">
+    <name>Renda</name>
+    <version>1.0.0</version>
+    <description>Modulo de controle de investimentos</description>
+    <url>https://girotodenis.github.io/plugin-renda/</url>
+    <downloadUrl>https://girotodenis.github.io/plugin-renda/releases/renda-plugin-1.0.0.jar</downloadUrl>
+    <sha256>afa9f700ce83bd5b632f92086ff07d613ab58b54bf77746e04cf77effb43ccbc</sha256>
+    <sizeBytes>43294</sizeBytes>
+    <minAppVersion>0.0.1</minAppVersion>
+    <releaseNotes>Versao inicial do plugin Renda.</releaseNotes>
+    <publishedAt>2026-12-15T16:55:00Z</publishedAt>
+  </plugin>
+</plugins>
