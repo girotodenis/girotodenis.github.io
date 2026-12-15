@@ -21,10 +21,10 @@
     <description>Tela teste com icones padrões do sistema</description>
     <url>https://girotodenis.github.io/plugin-teste/</url>
     <downloadUrl>https://girotodenis.github.io/plugin-teste/releases/teste-plugin-1.0.0.jar</downloadUrl>
-    <sha256>fc859ccfcbf98d9b3927a4604d1d34c5b57a4b8e117e4632f85e636abe292617</sha256>
-    <sizeBytes>18751</sizeBytes>
+    <sha256>e23fbce51ec5060e0494d74af486e44389e6f28ac4221c5d606ae7ae9449d176</sha256>
+    <sizeBytes>18715</sizeBytes>
     <minAppVersion>0.0.1</minAppVersion>
     <releaseNotes>Versao inicial do plugin Teste.</releaseNotes>
-    <publishedAt>2026-12-15T19:07:53Z</publishedAt>
+    <publishedAt>2026-12-15T19:08:25Z</publishedAt>
   </plugin>
 </plugins>
