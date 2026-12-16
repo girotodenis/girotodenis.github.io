@@ -1,11 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <plugins schemaVersion="2">
-  <updatedAt>2026-12-16T01:10:00Z</updatedAt>
+  <updatedAt>2026-12-16T05:12:15Z</updatedAt>
 
   <plugin id="icons-plugin">
     <name>Icons</name>
     <description>Temas de icones publicos (dark e light): Lucide, Tabler e Bootstrap</description>
     <url>https://girotodenis.github.io/plugin-icons/</url>
+  </plugin>
+
+  <plugin id="plugin-chat">
+    <name>Assistente IA</name>
+    <description>Assistente de IA via chat</description>
+    <url>https://girotodenis.github.io/plugin-chat/</url>
   </plugin>
 
   <plugin id="renda-plugin">
