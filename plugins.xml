@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <plugins schemaVersion="1">
-  <updatedAt>2026-12-15T20:30:44Z</updatedAt>
+  <updatedAt>2026-12-16T00:28:23Z</updatedAt>
 
   <plugin id="icons-plugin">
     <name>Icons</name>
@@ -30,14 +30,14 @@
 
   <plugin id="teste-plugin">
     <name>Teste</name>
-    <version>1.1.1</version>
+    <version>1.1.2</version>
     <description>Tela teste com icones padrões do sistema e do plugin-icons</description>
     <url>https://girotodenis.github.io/plugin-teste/</url>
-    <downloadUrl>https://girotodenis.github.io/plugin-teste/releases/teste-plugin-1.1.1.jar</downloadUrl>
-    <sha256>d37d56970669cb8b2595a0b8ff039052631d08236a48f839c91edd770777164c</sha256>
-    <sizeBytes>25596</sizeBytes>
+    <downloadUrl>https://girotodenis.github.io/plugin-teste/releases/teste-plugin-1.1.2.jar</downloadUrl>
+    <sha256>ead6281c7d7a0da1dbdd3759bd6c97e0e19721ba2dc7b4dad67ea4c98dc68f1a</sha256>
+    <sizeBytes>25601</sizeBytes>
     <minAppVersion>0.0.1</minAppVersion>
     <releaseNotes>Lista todos os icones do plugin-icons (dependencia icons-plugin).</releaseNotes>
-    <publishedAt>2026-12-15T20:30:44Z</publishedAt>
+    <publishedAt>2026-12-16T00:28:23Z</publishedAt>
   </plugin>
 </plugins>
