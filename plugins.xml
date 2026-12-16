@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <plugins schemaVersion="2">
-  <updatedAt>2026-12-16T05:12:15Z</updatedAt>
+  <updatedAt>2026-12-16T23:44:05Z</updatedAt>
+
+  <plugin id="certificado-digital">
+    <name>Certificado Digital</name>
+    <description>Assinatura e validação de documentos com certificados digitais A1 e A3 (PKCS#11 e Windows-MY), com suporte ICP-Brasil e CMS/PKCS#7 (.p7m e .p7s)</description>
+    <url>https://girotodenis.github.io/certificado-digital/</url>
+  </plugin>
 
   <plugin id="icons-plugin">
     <name>Icons</name>
@@ -10,7 +16,7 @@
 
   <plugin id="renda-plugin">
     <name>Renda</name>
-    <description>Modulo de controle de investimentos</description>
+    <description>Controle financeiro pessoal: dashboard, extrato, carteira de investimentos, bancos e gráficos com persistência em SQLite</description>
     <url>https://girotodenis.github.io/plugin-renda/</url>
   </plugin>
 
