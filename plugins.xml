@@ -8,12 +8,6 @@
     <url>https://girotodenis.github.io/plugin-icons/</url>
   </plugin>
 
-  <plugin id="plugin-chat">
-    <name>Assistente IA</name>
-    <description>Assistente de IA via chat</description>
-    <url>https://girotodenis.github.io/plugin-chat/</url>
-  </plugin>
-
   <plugin id="renda-plugin">
     <name>Renda</name>
     <description>Modulo de controle de investimentos</description>
@@ -21,7 +15,7 @@
   </plugin>
 
   <plugin id="teste-plugin">
-    <name>Teste</name>
+    <name>Showcase</name>
     <description>Tela teste com icones padrões do sistema e do plugin-icons</description>
     <url>https://girotodenis.github.io/plugin-teste/</url>
   </plugin>
