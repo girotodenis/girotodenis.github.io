@@ -1,43 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<plugins schemaVersion="1">
-  <updatedAt>2026-12-16T00:28:23Z</updatedAt>
+<plugins schemaVersion="2">
+  <updatedAt>2026-12-16T01:10:00Z</updatedAt>
 
   <plugin id="icons-plugin">
     <name>Icons</name>
-    <version>1.0.0</version>
     <description>Temas de icones publicos (dark e light): Lucide, Tabler e Bootstrap</description>
     <url>https://girotodenis.github.io/plugin-icons/</url>
-    <downloadUrl>https://girotodenis.github.io/plugin-icons/releases/icons-plugin-1.0.0.jar</downloadUrl>
-    <sha256>e98f18e390bc0f2dc34f8bc3110ba6f190f514f68b954b47e1ebf1aa24b4dd49</sha256>
-    <sizeBytes>141269</sizeBytes>
-    <minAppVersion>0.0.1</minAppVersion>
-    <releaseNotes>Versao inicial com 6 temas (dark/light) e 54 icones por tema.</releaseNotes>
-    <publishedAt>2026-12-15T20:06:22Z</publishedAt>
   </plugin>
 
   <plugin id="renda-plugin">
     <name>Renda</name>
-    <version>1.0.0</version>
     <description>Modulo de controle de investimentos</description>
     <url>https://girotodenis.github.io/plugin-renda/</url>
-    <downloadUrl>https://girotodenis.github.io/plugin-renda/releases/renda-plugin-1.0.0.jar</downloadUrl>
-    <sha256>2b8e111824a2d7eb2dd09cc5b4b7ace51930ec9f727dbff54db53a84e9192bcc</sha256>
-    <sizeBytes>43364</sizeBytes>
-    <minAppVersion>0.0.1</minAppVersion>
-    <releaseNotes>Versao inicial do plugin Renda.</releaseNotes>
-    <publishedAt>2026-12-15T16:55:00Z</publishedAt>
   </plugin>
 
   <plugin id="teste-plugin">
     <name>Teste</name>
-    <version>1.1.2</version>
     <description>Tela teste com icones padrões do sistema e do plugin-icons</description>
     <url>https://girotodenis.github.io/plugin-teste/</url>
-    <downloadUrl>https://girotodenis.github.io/plugin-teste/releases/teste-plugin-1.1.2.jar</downloadUrl>
-    <sha256>ead6281c7d7a0da1dbdd3759bd6c97e0e19721ba2dc7b4dad67ea4c98dc68f1a</sha256>
-    <sizeBytes>25601</sizeBytes>
-    <minAppVersion>0.0.1</minAppVersion>
-    <releaseNotes>Lista todos os icones do plugin-icons (dependencia icons-plugin).</releaseNotes>
-    <publishedAt>2026-12-16T00:28:23Z</publishedAt>
   </plugin>
 </plugins>
