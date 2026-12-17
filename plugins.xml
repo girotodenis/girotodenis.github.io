@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="ISO-8859-1"?>
 <plugins schemaVersion="2">
-  <updatedAt>2026-12-16T23:44:05Z</updatedAt>
+  <updatedAt>2026-12-17T16:05:01Z</updatedAt>
 
   <plugin id="certificado-digital">
     <name>Certificado Digital</name>
@@ -12,6 +12,12 @@
     <name>Icons</name>
     <description>Temas de icones publicos (dark e light): Lucide, Tabler e Bootstrap</description>
     <url>https://girotodenis.github.io/plugin-icons/</url>
+  </plugin>
+
+  <plugin id="oauth-plugin">
+    <name>OAuth</name>
+    <description>Autenticação OAuth 2.0 / OpenID Connect (Keycloak) com PKCE</description>
+    <url>https://girotodenis.github.io/plugin-oauth/</url>
   </plugin>
 
   <plugin id="renda-plugin">
